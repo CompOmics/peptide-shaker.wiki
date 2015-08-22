@@ -1,0 +1,31 @@
+0 - Overview/0.0-Overview.pdf
+1 - Identification/1.0 - Introduction/1.0-Introduction.pdf
+1 - Identification/1.1 - Database Generation/1.1-Database-Generation.pdf
+1 - Identification/1.2 - Peak List Generation/1.2-Peak-List-Generation.pdf
+1 - Identification/1.2 - Peak List Generation/resources/
+1 - Identification/1.3 - Peptide-Spectrum Matching/resources
+1 - Identification/1.4 - Identification Results/1.4-resources
+1 - Identification/1.3 - Peptide-Spectrum Matching/1.3-Peptide-Spectrum-Matching.pdf
+1 - Identification/1.3 - Peptide-Spectrum Matching/~$3_peptide_to_spectrum_matching.docx
+1 - Identification/1.4 - Identification Results/1.4-Identification-Results.pdf
+1 - Identification/1.4 - Identification Results/1.4-resources.zip
+1 - Identification/1.4 - Identification Results/~$4_identification_results.docx
+1 - Identification/1.5 - Peptide and Protein Validation/1.5-Peptide-and-Protein-Validation.pdf
+2 - Functional Analysis/2.0-Functional-Analysis.pdf
+2 - Functional Analysis/2.0-resources.zip
+2 - Functional Analysis/accessions.txt
+3 - Data Sharing/3.0 - Introduction/3.0-Introduction.pdf
+3 - Data Sharing/3.0 - Introduction/3.0_introduction.pdf
+3 - Data Sharing/3.1 - Submit/3.1-resources.zip
+3 - Data Sharing/3.1 - Submit/3.1-resources/PeptideShaker_Tutorial.mzid
+3 - Data Sharing/3.1 - Submit/3.1-resources
+3 - Data Sharing/3.1 - Submit/3.1-Submit.pdf
+3 - Data Sharing/3.2 - Browse/.tutorial.xml.swp
+3 - Data Sharing/3.2 - Browse/3.2-Browse.pdf
+*.zip
+*.mzid
+3 - Data Sharing/3.2 - Browse/3.2-resources
+*.pdf
+4 - Quantification/4.1 - Spectrum Counting/spectrum_counting.xlsx
+4 - Quantification/9_quantification_resources
+A - Answers/~$answers.docx
