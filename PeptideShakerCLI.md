@@ -1,31 +1,31 @@
-# `PeptideShaker Command Line Interface` #
+# PeptideShakerCLI
+
+# PeptideShaker Command Line Interface #
 
 The PeptideShaker command line interface can be used to process identification files and output identification results in various formats.
 
 There are six main sections to this page:
 
-  * [A) PeptideShakerCLI](#A)_PeptideShakerCLI.md) - data processing
-  * [B) ReportCLI](#B)_ReportCLI.md) - identification results exports
-  * [C) FollowUpCLI](#C)_FollowUpCLI.md) - export for follow up analysis
-  * [C) MzidCLI](#D)_MzidCLI.md) - export as mzIdentML
-  * [D) PathSettingsCLI](#E)_PathSettingsCLI.md) - set the paths to use
-  * [E) General](#F)_General.md) - general command line help
+  * [A) PeptideShakerCLI](#a---peptideshakercli) - data processing
+  * [B) ReportCLI](#b---reportcli) - identification results exports
+  * [C) FollowUpCLI](#c---followupcli) - export for follow up analysis
+  * [D) MzidCLI](#d---mzidcli) - export as mzIdentML
+  * [E) PathSettingsCLI](#e---pathsettingscli) - set the paths to use
+  * [E) General](#f---general) - general command line help
 
 Note that ReportCLI, FollowUpCLI, MzidCLI and PathSettingsCLI options can also be appended to PeptideShakerCLI command lines.
 
 All command line options have the same overall structure and only differ in the features and parameters available.
 
-The recommended way to generate an identification parameters file for use in PeptideShakerCLI, is via the SearchGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](http://code.google.com/p/compomics-utilities/wiki/IdentificationParametersCLI).
-
+The recommended way to generate an identification parameters file for use in PeptideShakerCLI, is via the SearchGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI).
 
 ---
 
-
-## A) PeptideShakerCLI ##
+## A - PeptideShakerCLI ##
 
 **Standard command line**
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [parameters]
 ```
 
@@ -39,7 +39,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -replicate                 The replicate number.
 
 -identification_files      Identification files (X!Tandem .t.xml, mzIdentML .mzid, MS Amanda .cvs, 
-                           OMSSA .omx, Mascot .dat files, Tide .txt, Comet .pep.xml or .zip) 
+                           OMSSAgo .omx, Mascot .dat files, Tide .txt, Comet .pep.xml or .zip) 
                            in a comma separated list or an entire folder.
                            Example: "file1.omx, file1.dat, file1.t.xml".
 
@@ -70,7 +70,6 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -species_update            Check for new species information in Ensembl and update if possible. 
                            (1: true, 0: false, default is '0').
 ```
-
 
 **Optional validation parameters**
 
@@ -133,12 +132,11 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -gui                       Use a dialog to display the progress (1: true, 0: false, default is '0').
 ```
 
-
 **PeptideShakerCLI Example**
 
 PeptideShakerCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI 
 -experiment myExperiment -sample mySample -replicate 1 
 -identification_files "C:\my folder" -spectrum_files "C:\my folder" 
@@ -148,17 +146,15 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI
 
 _Note that for readability the command is here split over multiple lines. When used the command should of course be a single line._
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
-
+[Go to top of page](#peptideshakercli)
 
 ---
 
-
-## B) ReportCLI ##
+## B - ReportCLI ##
 
 **Standard command line**
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters]
 ```
 
@@ -196,22 +192,20 @@ To add custom reports see Export > Identification Features > Reports in PeptideS
 
 ReportCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker:
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI 
 -in "C:\my folder\myCpsFile.cps" -out_reports "C:\my folder" -reports "0, 3"
 ```
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
-
+[Go to top of page](#peptideshakercli)
 
 ---
 
-
-## C) FollowUpCLI ##
+## C - FollowUpCLI ##
 
 **Standard command line**
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [parameters]
 ```
 
@@ -316,23 +310,21 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 
 FollowUpCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "C:\my folder\myCpsFile.cps" -spectrum_folder "C:\my folder" -psm_type 0
 ```
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
-
+[Go to top of page](#peptideshakercli)
 
 ---
 
-
-## D) MzidCLI ##
+## D - MzidCLI ##
 
 Available from PeptideShaker v0.30.0.
 
 **Standard command line**
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 ```
 
@@ -366,17 +358,15 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 -organization_url          Organization URL.             
 ```
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
-
+[Go to top of page](#peptideshakercli)
 
 ---
 
-
-## E) PathSettingsCLI ##
+## E - PathSettingsCLI ##
 
 **Standard command line**
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PathSettingsCLI [parameters]
 ```
 
@@ -411,19 +401,17 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PathSettingsCLI [para
 -pride_annotation          Folder containing the PRIDE annotation preferences.
 ```
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
-
+[Go to top of page](#peptideshakercli)
 
 ---
 
-
-## F) General ##
+## F - General ##
 
 **Comma Separated Lists**
 
 When using comma separated lists as input please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
 
-```
+```java
 -spectrum_files "C:\..\file_1.mgf, C:\..\file_2.mgf"
 ```
 
@@ -431,35 +419,32 @@ When using comma separated lists as input please pay attention to the quotes req
 
 In general it is recommended to use absolute paths.
 
-
 **Memory Settings**
 
 Remember that big datasets require more than the default memory provided to the Java virtual machine, so for larger dataset please increase the maximum memory setting. Example, for a maximum of 2GB of memory:
 
-```
+```java
 java -Xmx2048M -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [parameters]
 ```
 
-See also: [JavaTroubleShooting](http://code.google.com/p/compomics-utilities/wiki/JavaTroubleShooting).
-
+See also: [JavaTroubleShooting](https://github.com/compomics/compomics-utilities/wiki/JavaTroubleShooting).
 
 **Opening PeptideShaker Projects**
 
 To open a PeptideShaker project (cps file or zipped cps file) from the command line (for display in PeptideShaker) use the following command:
 
-```
+```java
 java -jar PeptideShaker-X.Y.Z.jar -cps "C:\my folder\myCpsFile.cps"
 ```
 
 To open a zipped PeptideShaker project via a URL from the command line (for display in PeptideShaker) use the following command:
 
-```
+```java
 java -jar PeptideShaker-X.Y.Z.jar -zipUrl "http://my_url/PS.zip" -zipUrlFolder C:\my folder\"
 ```
 
-
 **Help**
 
-If you experience any problems with the command line or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker) or set up an issue using the [issue tracking system](http://code.google.com/p/peptide-shaker/issues/list).
+If you experience any problems with the command line or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker) or set up an issue using the [issue tracking system](https://github.com/compomics/peptide-shaker/issues).
 
-[Go to top of page](#PeptideShaker_Command_Line_Interface.md)
+[Go to top of page](#peptideshakercli)
