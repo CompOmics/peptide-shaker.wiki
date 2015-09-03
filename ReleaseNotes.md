@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in PeptideShaker 1.0.1 (September 3. 2015):**
+
+ * BUG FIX: Fixed an issue with the wrapper in handling memory warnings for 32 bit Java 8.
+
+ * LIBRARY UPDATE: Updated utilities to version 4.0.4.
+
+---
+
 **Changes in PeptideShaker 1.0.0 (August 27. 2015):**
 
  * NEW FEATURE: PTM masses are now set via the atomic composition.
