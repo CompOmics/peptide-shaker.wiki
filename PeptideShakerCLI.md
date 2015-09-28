@@ -141,7 +141,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI
 -experiment myExperiment -sample mySample -replicate 1 
 -identification_files "C:\my folder" -spectrum_files "C:\my folder" 
 -id_params "C:\my folder\my_search_params.parameters" 
--out "C:\my folder\myCpsFile.cps"
+-out "C:\my folder\myCpsFile.cpsx"
 ```
 
 _Note that for readability the command is here split over multiple lines. When used the command should of course be a single line._
@@ -161,7 +161,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cps file)
+-in                        PeptideShaker project (.cpsx file)
 
 -out_reports               Output folder for report files. (Existing files will be overwritten.)
 ```
@@ -194,7 +194,7 @@ ReportCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual versi
 
 ```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI 
--in "C:\my folder\myCpsFile.cps" -out_reports "C:\my folder" -reports "0, 3"
+-in "C:\my folder\myCpsFile.cpsx" -out_reports "C:\my folder" -reports "0, 3"
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -212,7 +212,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cps file)
+-in                        PeptideShaker project (.cpsx file)
 ```
 
 **Optional recalibration parameters**
@@ -311,7 +311,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 FollowUpCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
 
 ```java
-java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "C:\my folder\myCpsFile.cps" -spectrum_folder "C:\my folder" -psm_type 0
+java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "C:\my folder\myCpsFile.cpsx" -spectrum_folder "C:\my folder" -psm_type 0
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -331,7 +331,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 **Mandatory parameters**
 
 ```
--in                        PeptideShaker project (.cps file)
+-in                        PeptideShaker project (.cpsx file)
 
 -output_file               Output file.
 
@@ -434,7 +434,7 @@ See also: [JavaTroubleShooting](https://github.com/compomics/compomics-utilities
 To open a PeptideShaker project (cps file or zipped cps file) from the command line (for display in PeptideShaker) use the following command:
 
 ```java
-java -jar PeptideShaker-X.Y.Z.jar -cps "C:\my folder\myCpsFile.cps"
+java -jar PeptideShaker-X.Y.Z.jar -cps "C:\my folder\myCpsFile.cpsx"
 ```
 
 To open a zipped PeptideShaker project via a URL from the command line (for display in PeptideShaker) use the following command:
