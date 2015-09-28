@@ -41,19 +41,21 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -identification_files      Identification files (X!Tandem .t.xml, mzIdentML .mzid, MS Amanda .cvs, 
                            OMSSAgo .omx, Mascot .dat files, Tide .txt, Comet .pep.xml or .zip) 
                            in a comma separated list or an entire folder.
-                           Example: "file1.omx, file1.dat, file1.t.xml".
+                           Example: "c:\file1.omx, c:\file1.dat, c:\file1.t.xml".
 
--out                       PeptideShaker output file. If the file already exists 
+-out                       PeptideShaker output file (.cpsx). If the file already exists 
                            it will be silently overwritten.
+                           Example: "c:\ps_output.cpsx".
 
 -spectrum_files (*)        The spectrum files (mgf format) in a comma
                            separated list or an entire folder.
-                           Example: "file1.mgf, file2.mgf".
+                           Example: "c:\file1.mgf, c:\file2.mgf".
 
--id_params (*)             The identification parameters file. 
+-id_params (*)             The identification parameters file (.par). 
                            Generated using SeachGUI or via IdentificationParametersCLI. 
                            This file is automatically saved by SearchGUI along with the 
                            identification files.
+                           Example: "c:\search_parameters.par".
 
 (*) Not mandatory if these files are part of a zip file input with the identification files. (from v0.36.0)
 ```
@@ -319,8 +321,6 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "C:\m
 ---
 
 ## D - MzidCLI ##
-
-Available from PeptideShaker v0.30.0.
 
 **Standard command line**
 
