@@ -57,7 +57,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
                            identification files.
                            Example: "c:\search_parameters.par".
 
-(*) Not mandatory if these files are part of a zip file input with the identification files. (from v0.36.0)
+(*) Not mandatory if these files are part of a zip file input with the identification files.
 ```
 
 **Optional gene annotation parameter**
