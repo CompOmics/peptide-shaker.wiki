@@ -2,6 +2,20 @@
 
 ---
 
+**Changes in PeptideShaker 1.1.0 (October 12. 2015):**
+
+ * FEATURE IMPROVEMENT: Sped up the peptide to protein mapping.
+
+ * BUG FIX: Corrected a bug in the use of the temp folder in command line (thanks to Jean-Francois Lucier).
+ * BUG FIX: Cleaned up some of the saving code which would not work without a waiting handler.
+
+ * LIBRARY UPDATE: Updated omssa-parser to version 1.7.1.
+ * LIBRARY UPDATE: Updated xtandem-parser to version 1.8.1.
+ * LIBRARY UPDATE: Updated mascotdatfile to version 3.4.32.
+ * LIBRARY UPDATE: Updated utilities to version 4.0.14.
+
+----
+
 **Changes in PeptideShaker 1.0.9 (October 3. 2015):**
 
  * LIBRARY UPDATE: Updated utilities to version 4.0.13.
