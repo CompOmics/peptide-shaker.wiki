@@ -174,18 +174,24 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
 -reports                   Comma separated list of types of report to export. 
                            0: Certificate of Analysis, 
                            1: Default Hierarchical Report,
-                           2: Default PSM Report, 
-                           3: Default Peptide Report, 
-                           4: Default Protein Report, 
-                           5-n: Your own custom reports.
+                           2: Default PSM Phosphorylation Report, 
+                           3: Default PSM Report, 
+                           4: Default Peptide Phosphorylation Report, 
+                           5: Default Peptide Report, 
+                           6: Default Protein Phosphorylation Report, 
+                           7: Default Protein Report, 
+                           8-n: Your own custom reports.
 
 -documentation             Comma separated list of types of report documentation to export. 
                            0: Certificate of Analysis, 
                            1: Default Hierarchical Report,
-                           2: Default PSM Report, 
-                           3: Default Peptide Report, 
-                           4: Default Protein Report,
-                           5-n: Your own custom reports.
+                           2: Default PSM Phosphorylation Report, 
+                           3: Default PSM Report, 
+                           4: Default Peptide Phosphorylation Report, 
+                           5: Default Peptide Report, 
+                           6: Default Protein Phosphorylation Report, 
+                           7: Default Protein Report, 
+                           8-n: Your own custom reports.
 ```
 
 To add custom reports see Export > Identification Features > Reports in PeptideShaker.
