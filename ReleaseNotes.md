@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in PeptideShaker 1.1.3 (October 22. 2015):**
+
+* BUG FIX: Made the tool work on Java 1.6 again.
+
+* LIBRARY UPDATE: Updated utilities to version 4.1.8.
+
+----
+
 **Changes in PeptideShaker 1.1.2 (October 16. 2015):**
 
  * FEATURE IMPROVEMENT: Updated Ensembl Genomes to version 29.
