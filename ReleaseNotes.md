@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.2.0 (Coming soon...):**
+**Changes in PeptideShaker 1.2.0 (December 2. 2015):**
 
 * FEATURE IMPROVEMENT: Added support for LysargiNase.
 * FEATURE IMPROVEMENT: Improved the Validation plots.
@@ -19,7 +19,7 @@
 * BUG FIX: Fixed a bug in the #Unique PSMs plot in the Spectrum IDs tab.
 * BUG FIX: Fixed a possible null pointer in the protein inference peptide level dialog.
 
-* LIBRARY UPDATE: Updated utilities to version 4.1.10.
+* LIBRARY UPDATE: Updated utilities to version 4.1.13.
 
 ----
 
