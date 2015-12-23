@@ -399,6 +399,20 @@ To open a zipped PeptideShaker project via a URL from the command line (for disp
 java -jar PeptideShaker-X.Y.Z.jar -zipUrl "http://my_url/PS.zip" -zipUrlFolder C:\my folder\"
 ```
 
+**Opening a PX Accession for Reshaking**
+
+To open a PX accession directly in the Reshake mode use:
+
+```java
+java -jar PeptideShaker-X.Y.Z.jar -pxAccession "yourPxAccesion"
+```
+
+To open private data use:
+
+```java
+java -jar PeptideShaker-X.Y.Z.jar -pxAccession "yourPxAccesion" -pxAccessionPrivate
+```
+
 **Help**
 
 If you experience any problems with the command line or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker) or set up an issue using the [issue tracking system](https://github.com/compomics/peptide-shaker/issues).
