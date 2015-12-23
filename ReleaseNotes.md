@@ -2,6 +2,34 @@
 
 ---
 
+**Changes in PeptideShaker 1.3.0 (Coming soon...):**
+
+* NEW FEATURE: A log folder can now be selected when operating in command line.
+
+* FEATURE IMPROVEMENT: Added options for starting PRIDE Reshake with a given PX accession from the command line.
+* FEATURE IMPROVEMENT: Added support for Semi-Arg-C.
+* FEATURE IMPROVEMENT: Added links to PRIDE Inspector and ProteomeXchange in the mzIdentML export complete dialog.
+* FEATURE IMPROVEMENT: The protein inference database is now also updated if it is the same as the search database and not found when loading search result files.
+* FEATURE IMPROVEMENT: Updated the Ensembl mappings to version 83.
+* FEATURE IMPROVEMENT: Improved the names of the plots in the Validation tab and updated the help text accordingly.
+* FEATURE IMPROVEMENT: First attempt at supporting fragment ion tolerance in ppm. 
+* FEATURE IMPROVEMENT: The precursor and fragment ion tolerance types are now extracted from PRIDE XML files when using PRIDE Reshake.
+
+* BUG FIX: The UniProt taxonomy mapping is now loaded before working with the identification parameters avoiding a null pointer when loading files containing search parameters only.
+* BUG FIX: Fixed a bug in the Filter dialogs where it was impossible to add filters unless there was at least one filter already in the table.
+* BUG FIX: Fixed a minor bug in the canceling of the Filter dialogs.
+* BUG FIX: Fixed bugs in the reprocessing of private PRIDE data. 
+* BUG FIX: Added a fix for a Java bug where the button for the scroll bar could disappear on certain Java versions.
+* BUG FIX: Corrected the escaping if illegal characters when exporting to PRIDE XML and mzIdentML.
+* BUG FIX: The H2O neutral losses are now back in the FragmentIonTable. 
+* BUG FIX: The bubble plots now react to the user annotation settings.
+* BUG FIX: Fixed an error in the "Thermolysin, no P rule" enzyme, where the P rule was actually added.
+* BUG FIX: Corrected a bug where the Tide format was not displayed properly.
+
+* LIBRARY UPDATE: Updated utilities to version 4.3.2.
+
+----
+
 **Changes in PeptideShaker 1.2.2 (December 7. 2015):**
 
 * LIBRARY UPDATE: Updated utilities to version 4.1.15.
