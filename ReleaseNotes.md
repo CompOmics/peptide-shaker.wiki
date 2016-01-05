@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.3.3 (January 5. 2015):**
+**Changes in PeptideShaker 1.3.3 (January 5. 2016):**
 
 * FEATURE IMPROVEMENT: Added support for the number of missed cleavages filters to the command line.
 * FEATURE IMPROVEMENT: Corrected minor issues with the command line documentation and made it more readable.
