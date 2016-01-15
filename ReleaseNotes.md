@@ -2,6 +2,22 @@
 
 ---
 
+**Changes in PeptideShaker 1.4.0 (January 15. 2016):**
+
+* NEW FEATURE: Added support for related ions in the spectrum annotation. 
+
+* FEATURE IMPROVEMENT: Improved the handling of datasets where variable modifications targeting termini and amino acids are searched together.
+* FEATURE IMPROVEMENT: Updated the documentation of the peptide export.
+* FEATURE IMPROVEMENT: Improved the handling of backed-up PTMs.
+
+* BUG FIX: Fixed a bug where PTM names could be incorrectly assigned between PTMs of same mass.
+* BUG FIX: Fixed a bug resulting in a duplicate key exception when not using PhosphoRS.
+* BUG FIX: Fixed a bug in the neutral losses map where the reverse neutral losses were not added.
+
+* LIBRARY UPDATE: Updated utilities to version 4.3.11.
+
+----
+
 **Changes in PeptideShaker 1.3.6 (January 8. 2016):**
 
 * FEATURE IMPROVEMENT: Updated the ISAS logo in the Welcome and Getting Started dialogs.
