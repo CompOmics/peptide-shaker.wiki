@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.5.0 (Coming soon...):**
+**Changes in PeptideShaker 1.5.0 (January 22. 2016):**
 
 * NEW FEATURE: Added peptide level modification QC plots.
 
