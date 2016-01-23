@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 1.5.1 (January 23. 2016):**
+
+* LIBRARY UPDATE: Updated X!Tandem Parser to version 1.10.0, fixing a bug in the handling of multiple fixed PTMs of the same type on the same peptide.
+
+----
+
 **Changes in PeptideShaker 1.5.0 (January 22. 2016):**
 
 * NEW FEATURE: Added peptide level modification QC plots.
