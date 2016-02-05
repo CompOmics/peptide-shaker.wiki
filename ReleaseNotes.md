@@ -2,6 +2,22 @@
 
 ---
 
+**Changes in PeptideShaker 1.7.2 (February 5. 2016):**
+
+* BUG FIX: Fixed a bug in the loading of the user PTMs in the SearchSettingsDialog. 
+* BUG FIX: User defined neutral losses and reporter ions are now loaded correctly when reading the PTM factory.
+* BUG FIX: The PTM Dialog now checks if reporter ion and neutral loss names are unique before adding them.
+* BUG FIX: Fixed a bug in the PTM Dialog where user defined neutral losses where always of type fixed.
+* BUG FIX: Fixed a bug in the isSameAs method in ReporterIon that relied on theoretical mass and not composition.
+* BUG FIX: Fixed bugs in the Gene Details dialog where protein groups was not supported.
+* BUG FIX: Fixed a bug in the command line where a moved FASTA file could not be found even when in the SearchGUI zipped output.
+* BUG FIX: Fixed a bug that resulted in it not being possible to sort on the Chromosome column.
+
+* LIBRARY UPDATE: Updated jsparklines to version 1.0.7.
+* LIBRARY UPDATE: Updated utilities to version 4.3.20.
+
+----
+
 **Changes in PeptideShaker 1.7.1 (February 1. 2016):**
 
 * BUG FIX: Fixed an uncommon issue in the PTM scoring that could cause the processing of the data to fail.
