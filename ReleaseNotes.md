@@ -2,6 +2,24 @@
 
 ---
 
+**Changes in PeptideShaker 1.7.5 (February 12. 2016):**
+
+* FEATURE IMPROVEMENT: Extended the peptide and PSM reports.
+
+* BUG FIX: Fixed bugs in the PSM export that resulted in null pointers when exporting the algorithm scores.
+* BUG FIX: If the output file on the command line is given as the file name only, this is now picked up and an error displayed.
+* BUG FIX: Fixed GUI alignment issues in the Welcome dialog. 
+* BUG FIX: Minor correction in the command line documentation for the comet_num_ptms option.
+* BUG FIX: Corrected an error in the definition of the iTRAQ 8plex 115 ion. 
+* BUG FIX: Made sure that the variable PTM names are checked (for if a PTM with that name exists) when setting up the identification parameters from the command line (the fixed PTM names were already checked).
+* BUG FIX: Fixed a bug in the ProteinInferencePreferences that resulted in a null pointer if the database was not set (for example when the parameter file was created in DeNovoGUI).
+* BUG FIX: Fixed a bug in the command line for displaying the list of supported PTMs, where the -out parameter was required.
+* BUG FIX: Renamed the PTM "Dimethylation of K 2H(4)" to "Label of K 2H(4)". 
+
+* LIBRARY UPDATE: Updated utilities to version 4.3.22.
+
+----
+
 **Changes in PeptideShaker 1.7.4 (February 8. 2016):**
 
 * BUG FIX: Fixed bugs in the PSM export that resulted in null pointers when exporting the algorithm scores.
