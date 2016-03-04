@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in PeptideShaker 1.8.1 (March 4. 2016):**
+
+* BUG FIX: Fixed bugs in the loading of de novo data.
+
+* LIBRARY UPDATE: Updated utilities to version 4.5.3.
+
+----
+
 **Changes in PeptideShaker 1.8.0 (February 29. 2016):**
 
 * FEATURE IMPROVEMENT: Sped up and corrected bugs in the PhosphoRS PTM scoring.
