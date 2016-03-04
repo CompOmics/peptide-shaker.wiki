@@ -6,7 +6,7 @@
 
 * FEATURE IMPROVEMENT: Updated the default PTM localization settings. 
 
-* BUG FIX: Correction in the itraq 4-plex 115 mass.
+* BUG FIX: Correction in the iTRAQ 4-plex 115 mass.
 * BUG FIX: It is now possible to open the ProteinInferenceSettingsDialog even if the FASTA file is not set.
 * BUG FIX: The check for comma in PTM names now actually works.
 * BUG FIX: Fixed bugs in the loading of de novo data.
