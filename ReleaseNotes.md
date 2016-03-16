@@ -9,6 +9,7 @@
  * FEATURE IMPROVEMENT: Added new PTM: Dimethylation of K 2H(6) 13C(2), also corrected "Dimethylation of peptide N-term K" to "Dimethylation of peptide N-term" and "Dimethylation of peptide N-term K 2H4" to "Dimethylation of peptide N-term 2H4".
  * FEATURE IMPROVEMENT: Updated the Ensembl mappings to version 84.
 
+ * BUG FIX: Fixed bugs in the PTM scoring that could occur in rare cases.
  * BUG FIX: Fixed a bug in the background color for the drop down menus with tooltips.
  * BUG FIX: Fixed a bug in the PTM dialog where empty patterns were not handled correctly for user defined PTMs.
  * BUG FIX: Corrected a bug in the phosphorylation exports. 
