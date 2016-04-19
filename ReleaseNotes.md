@@ -9,7 +9,7 @@
  * BUG FIX: Corrected a bug in PhosphoRS leading to rounding errors. 
  * BUG FIX: Corrected potential threading issues in the estimation of masses.
  * BUG FIX: Corrected an error in the parsing of the maximal precursor deviation allowed in the import filters.
- * BUG FIX: Minor correction in the command line documentation of the identification parameters.
+ * BUG FIX: Minor correction in the command line documentation for the import_precurosor_mz and import_precurosor_mz_ppm parameters.
  * BUG FIX: Corrected a bug in the annotation of confident sites.
  * BUG FIX: Corrected the target/decoy histogram plot.
 
