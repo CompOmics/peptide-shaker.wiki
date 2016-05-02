@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in PeptideShaker 1.10.2 (May 2. 2016):**
+
+ * BUG FIX: Corrected a bug in the setting of the precursor mass filter. 
+ * BUG FIX: Corrected a bug in the Gene Preferences dialog resulting in an error when no internet connection was available.
+
+ * LIBRARY UPDATE: Updated utilities to version 4.5.16.
+
+----
+
 **Changes in PeptideShaker 1.10.1 (April 21. 2016):**
 
  * FEATURE IMPROVEMENT: Non-html characters are now escaped when exporting to protein descriptions in mzIdentML files.
