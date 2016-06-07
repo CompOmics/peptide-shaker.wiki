@@ -9,7 +9,7 @@
  * NEW FEATURE: Added the possibility to tune the protein inference.
 
  * FEATURE IMPROVEMENT: Significantly sped up the peptide to protein mapping.
- * FEATURE IMPROVEMENT: PTM PTM site inference is now done after PTM site scoring. 
+ * FEATURE IMPROVEMENT: PSM PTM site inference is now done after PTM site scoring. 
  * FEATURE IMPROVEMENT: Multithreaded the estimation of PSM scores. 
  * FEATURE IMPROVEMENT: Corrected potential threading issues and improved the multithreaded performance of the input and target decoy map.
  * FEATURE IMPROVEMENT: Peptides that are shorter or longer than the min/max peptide length allowed in the filters are now filtered out before the peptide validation starts.
