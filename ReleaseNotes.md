@@ -7,7 +7,7 @@
 * NEW FEATURE: Added support for loading Morpheus pepXML files.
 * NEW FEATURE: Made it possible to export the fragment ions of secondary matches.
 
-* FEATURE IMPROVEMENT: Updated GO and gene mappings to Ensembl 85 and 
+* FEATURE IMPROVEMENT: Updated GO and gene mappings to Ensembl 85 and 32.
 * FEATURE IMPROVEMENT: Made the probability estimation of intermediate scores more conservative.
 * FEATURE IMPROVEMENT: The consensus score is now estimated based on the confidence.
 
