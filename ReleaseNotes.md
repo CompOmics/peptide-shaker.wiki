@@ -2,6 +2,19 @@
 
 ---
 
+**Changes in PeptideShaker 1.13.1 (August 19. 2016):**
+
+* NEW FEATURE: Added support for loading PEAKS Studio mzIdentML files.
+* NEW FEATURE: Added support for loading Protein Pilot mzIdentML files.
+
+* FEATURE IMPROVEMENT: Speed-ups in the use of the cache.
+
+* BUG FIX: Fixed potential multithreading issues.
+
+* LIBRARY UPDATE: Updated utilities to version 4.7.1.
+
+----
+
 **Changes in PeptideShaker 1.13.0 (August 13. 2016):**
 
 * NEW FEATURE: Added support for loading Morpheus pepXML files.
