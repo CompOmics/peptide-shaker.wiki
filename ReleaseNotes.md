@@ -2,6 +2,25 @@
 
 ---
 
+**Changes in PeptideShaker 1.14.0 (November 4. 2016):**
+
+* NEW FEATURE: Implemented the hyperscore for de novo mathces.
+
+* FEATURE IMPROVEMENT: Extended and simplified the enzyme support.
+* FEATURE IMPROVEMENT: Improved the use of the cache.
+* FEATURE IMPROVEMENT: Improved some of the command line error messages.
+* FEATURE IMPROVEMENT: Updated Ensembl genomes to version 33.
+* FEATURE IMPROVEMENT: Minor speed improvements.
+* FEATURE IMPROVEMENT: Improved the handling of the exception encountered when attempting to index too large databases.
+
+* BUG FIX: Escaped a potential null exception that could occur when downloading gene mappings.
+* BUG FIX: Corrected a bug where only the identified spectra were included in the export of non-validated PSMs.
+* BUG FIX: Corrections to the PepXML export.
+
+* LIBRARY UPDATE: Updated utilities to version 4.8.4.
+
+----
+
 **Changes in PeptideShaker 1.13.6 (October 10. 2016):**
 
 * BUG FIX: Fixed a bug in the annotation of spectra with variable modifications.
