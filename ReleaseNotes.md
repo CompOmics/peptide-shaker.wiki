@@ -2,6 +2,20 @@
 
 ---
 
+**Changes in PeptideShaker 1.14.3 (November 11. 2016):**
+
+* FEATURE IMPROVEMENT: Updated Ensembl to version 87.
+* FEATURE IMPROVEMENT: Updated Ensembl genomes to version 34.
+* FEATURE IMPROVEMENT: Deprecated the PRIDE XML export.
+
+* BUG FIX:Refinement PTMs are no longer handled as variable PTMs in PeptideShaker.
+* BUG FIX:Fixed format issues in the certificate of analysis.
+* BUG FIX:Fixed a bug where the annotation sliders could get stuck.
+
+* LIBRARY UPDATE: Updated utilities to version 4.8.7.
+
+---
+
 **Changes in PeptideShaker 1.14.2 (November 7. 2016):**
 
 * BUG FIX: Added the PRIDE cluster confidence categories to PRIDE Reshake.
