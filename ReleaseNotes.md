@@ -8,9 +8,9 @@
 * FEATURE IMPROVEMENT: Updated Ensembl genomes to version 34.
 * FEATURE IMPROVEMENT: Deprecated the PRIDE XML export.
 
-* BUG FIX:Refinement PTMs are no longer handled as variable PTMs in PeptideShaker.
-* BUG FIX:Fixed format issues in the certificate of analysis.
-* BUG FIX:Fixed a bug where the annotation sliders could get stuck.
+* BUG FIX: Refinement PTMs are no longer handled as variable PTMs in PeptideShaker.
+* BUG FIX: Fixed format issues in the certificate of analysis.
+* BUG FIX: Fixed a bug where the annotation sliders could get stuck.
 
 * LIBRARY UPDATE: Updated utilities to version 4.8.7.
 
