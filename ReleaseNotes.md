@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.5 (November 21. 2016):**
+**Changes in PeptideShaker 1.14.5 (December 21. 2016):**
 
 * BUG FIX: Fixed bugs in the IdentificationParametersInputBean for checking the isotope range where negative values were not allowed.
 
@@ -10,7 +10,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.4 (November 12. 2016):**
+**Changes in PeptideShaker 1.14.4 (December 12. 2016):**
 
 * LIBRARY UPDATE: Updated xtandem-parser to version 1.8.0.
 * LIBRARY UPDATE: Updated omssa-parser to version 1.12.0.
@@ -18,7 +18,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.3 (November 11. 2016):**
+**Changes in PeptideShaker 1.14.3 (December 11. 2016):**
 
 * FEATURE IMPROVEMENT: Updated Ensembl to version 87.
 * FEATURE IMPROVEMENT: Updated Ensembl genomes to version 34.
@@ -32,7 +32,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.2 (November 7. 2016):**
+**Changes in PeptideShaker 1.14.2 (December 7. 2016):**
 
 * BUG FIX: Added the PRIDE cluster confidence categories to PRIDE Reshake.
 * BUG FIX: Fixed an issue in the Find feature where the focus was lost in the text input field.
@@ -43,7 +43,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.1 (November 5. 2016):**
+**Changes in PeptideShaker 1.14.1 (December 5. 2016):**
 
 * BUG FIX: Fixed the backwards compatibility.
 
@@ -51,7 +51,7 @@
 
 ---
 
-**Changes in PeptideShaker 1.14.0 (November 4. 2016):**
+**Changes in PeptideShaker 1.14.0 (December 4. 2016):**
 
 * NEW FEATURE: Implemented the hyperscore for de novo mathces.
 
