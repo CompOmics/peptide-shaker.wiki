@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in PeptideShaker 1.15.1 (February 8. 2017):**
+
+* BUG FIX: Fixed a bug in the handling of neutral losses in the mzIdentML export.
+* BUG FIX: Improved the interaction between the object cache and database. 
+
+* LIBRARY UPDATE: Updated utilities to version 4.11.0.
+
+---
+
 **Changes in PeptideShaker 1.15.0 (January 31. 2017):**
 
 * FEATURE IMPROVEMENT: Sped ups in the protein inference.
