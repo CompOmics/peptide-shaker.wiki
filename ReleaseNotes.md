@@ -2,6 +2,17 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.1 (March 2. 2017):**
+
+* BUG FIX: Fixed a bug in the mzIdentML file reader that resulted in only the first SpectrumIdentificationItem being loaded for each SpectrumIdentificationResult element.
+* BUG FIX: Removed the upper limitation for the number of threads/cores in the Processing Preferences dialog.
+* BUG FIX: Increased the project batch size in the PRIDE Reshake from 100 to 200.
+
+* LIBRARY UPDATE: Updated web-service-model to version 0.2.13.
+* LIBRARY UPDATE: Updated utilities to version 4.11.2.
+
+---
+
 **Changes in PeptideShaker 1.16.0 (February 15. 2017):**
 
 * BUG FIX: Fixed issues in the FASTA file indexing.
