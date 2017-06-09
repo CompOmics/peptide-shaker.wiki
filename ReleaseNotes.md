@@ -5,7 +5,7 @@
 **Changes in PeptideShaker 1.16.10 (June 9. 2017):**
 
 * FEATURE IMPROVEMENT: Updated Ensembl to version 89.
-* FEATURE IMPROVEMENT: Cleaned up the help files.
+* FEATURE IMPROVEMENT: Cleaned up the help files. (work in progress)
 
 * BUG FIX: Corrected errors in the mzIdentML export where only one modification was exported when having multiple modifications with the same mass shift.
 * BUG FIX: Fixed bugs in the mzid export where only the main modifications were exported.
