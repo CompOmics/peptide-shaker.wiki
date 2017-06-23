@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.11 (June 23. 2017):**
+
+* FEATURE IMPROVEMENT: Updated the example dataset.
+* FEATURE IMPROVEMENT: Updated Ensembl Genomes to version 36.
+
+* LIBRARY UPDATE: Updated utilities to version 4.11.17.
+
+---
+
 **Changes in PeptideShaker 1.16.10 (June 9. 2017):**
 
 * FEATURE IMPROVEMENT: Updated Ensembl to version 89.
