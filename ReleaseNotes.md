@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.17 (March 15. 2018):**
+
+* BUG FIX: Fixed backwards compatibility issues with opening old projects.
+
+* LIBRARY UPDATE: Updated utilities to version 4.12.0.
+
+---
+
 **Changes in PeptideShaker 1.16.16 (March 9. 2018):**
 
 * BUG FIX: Fixed issues with the PRIDE Reshake.
