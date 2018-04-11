@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.18 (April 11. 2018):**
+
+* BUG FIX: Updated the parsing of the organism information from UniProt headers (after UniProt added the NCBI tax id to the headers)
+* BUG FIX: Fixed backwards compatibility issues with opening old projects.
+
+* LIBRARY UPDATE: Updated utilities to version 4.12.1.
+
+---
+
 **Changes in PeptideShaker 1.16.17 (March 15. 2018):**
 
 * BUG FIX: Fixed backwards compatibility issues with opening old projects.
