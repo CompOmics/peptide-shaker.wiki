@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.20 (April 25. 2018):**
+
+* BUG FIX: Fixed a memory leak in the mgf and mzIdentML exports.
+* BUG FIX: Fixed a bug in the IdentificationParametersInputBean where a break was missing when setting the cleavage preferences for MS-GF+.
+
+* LIBRARY UPDATE: Updated utilities to version 4.12.3.
+
+----
+
 **Changes in PeptideShaker 1.16.19 (April 13. 2018):**
 
 * BUG FIX: Fixed bugs in the automatic detection of enzyme specificity that failed if non-enzymatic digestion was used.
@@ -12,6 +21,7 @@
 
 **Changes in PeptideShaker 1.16.18 (April 11. 2018):**
 
+* FEATURE IMPROVEMENT: Updated the example dataset.
 * FEATURE IMPROVEMENT: Added support for Pyrrolysine immonium ions.
 
 * BUG FIX: Updated the parsing of the organism information from UniProt headers (after UniProt added the NCBI tax id to the headers)
