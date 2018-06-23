@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 1.16.26 (June 24. 2018):**
+
+* BUG FIX: Fixed a bug where the PathSettingsCLI options where not supported when using the ReportCLI.
+
+----
+
 **Changes in PeptideShaker 1.16.25 (June 15. 2018):**
 
 * FEATURE IMPROVEMENT: Updated the example dataset.
