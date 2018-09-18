@@ -125,7 +125,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
                            9: Default Protein Report, 
                            10: Default Protein Report with non-validated matches, 
                            11: Extended PSM Report, 
-                           9-n: Your own custom reports.
+                           12-n: Your own custom reports.
 
 
 
@@ -142,7 +142,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI [parameters
                            9: Default Protein Report, 
                            10: Default Protein Report with non-validated matches, 
                            11: Extended PSM Report, 
-                           9-n: Your own custom reports.
+                           12-n: Your own custom reports.
 ```
 
 To add custom reports see Export > Identification Features > Reports in PeptideShaker.
