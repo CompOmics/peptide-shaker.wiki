@@ -5,7 +5,7 @@
 **Changes in PeptideShaker 1.16.33 (November 9. 2018):**
 
 * BUG FIX: Fixed issues with http/https when accessing UniProt. 
-* LIBRARY UPDATE: Updated utilities to version 4.12.10.
+* LIBRARY UPDATE: Updated utilities to version 4.12.11.
 
 ----
 
