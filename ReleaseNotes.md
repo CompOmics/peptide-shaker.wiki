@@ -4,7 +4,7 @@
 
 **Changes in PeptideShaker 1.16.38 (February 1. 2019):**
 
-* NEW FEATURE: Made the -out option non-mandatory, making it possible to, for example, only generate an mzid file as output.
+* FEATURE IMPROVEMENT: Made the -out option non-mandatory, making it possible to, for example, only generate an mzid file as output.
 
 * BUG FIX: Fixed a bug in the closing of the PeptideShaker db when ran via the command line.
 
