@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 2.0.0-beta (November 4. 2020):**
+**Changes in PeptideShaker 2.0.0 (November 4. 2020):**
 
 * NEW FEATURE: Added support for spectrum files in mzML format.
 * NEW FEATURE: Added support for loading Morpheus mzIdentML files files.
@@ -20,7 +20,7 @@
 * FEATURE IMPROVEMENT: Updated the validation icons and added a new icon for "Not Validated".
 * FEATURE IMPROVEMENT: Refactored the command lines.
 * FEATURE IMPROVEMENT: Enabled partial projects processing (i.e. PSMs or peptide and PSMs only).
-* FEATURE IMPROVEMENT: Moved the code to Java 14.
+* FEATURE IMPROVEMENT: Moved the code to Java 14. Note that Java 9 or newer is now required to run PeptideShaker!
 * FEATURE IMPROVEMENT: Removed charge/modification grouping of PSM/peptides during scoring.
 * FEATURE IMPROVEMENT: Better use of secondary hits.
 * FEATURE IMPROVEMENT: Filtered hits are now visible in the interface.
