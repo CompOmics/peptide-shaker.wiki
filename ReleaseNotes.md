@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 2.0.1 (November 11. 2020):**
+
+* BUG FIX: Fixed bugs in the gzip options for the MzidCLI and ReportCLI command lines.
+
+----
+
 **Changes in PeptideShaker 2.0.0 (November 4. 2020):**
 
 * NEW FEATURE: Added support for spectrum files in mzML format.
