@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in PeptideShaker 2.0.5 (November 20. 2020):**
+
+* FEATURE IMPROVEMENT: Added support for parsing spectrum titles with leading or trailing white space.
+* BUG FIX: 
+* LIBRARY UPDATE: Updated utilities to version 5.0.1.
+
+---
+
 **Changes in PeptideShaker 2.0.4 (November 18. 2020):**
 
 * BUG FIX: Fixed bugs with locating moved FASTA and spectrum files.
