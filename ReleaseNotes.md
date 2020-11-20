@@ -5,7 +5,8 @@
 **Changes in PeptideShaker 2.0.5 (November 20. 2020):**
 
 * FEATURE IMPROVEMENT: Added support for parsing spectrum titles with leading or trailing white space.
-* BUG FIX: 
+* FEATURE IMPROVEMENT: Hid the kryo illegal reflective access warning messages.
+* BUG FIX: Added missing mgf file extensions in the follow up exports.
 * LIBRARY UPDATE: Updated utilities to version 5.0.1.
 
 ---
