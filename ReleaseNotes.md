@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 2.0.10 (January 121. 2021):**
+
+* BUG FIX: Fixed a bug in the export of non-enzymatic peptides.
+* LIBRARY UPDATE: Updated utilities to version 5.0.6.
+
+---
+
 **Changes in PeptideShaker 2.0.9 (January 18. 2021):**
 
 * BUG FIX: Fixed a bug in the protein inference graphs for displaying non-enzymatic peptides.
