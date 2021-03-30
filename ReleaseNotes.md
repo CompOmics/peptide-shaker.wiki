@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 2.0.18 (March 30. 2021):**
+
+* FBUG FIX: Fixed a bug in the check for duplicate accession numbers in FASTA files.
+* LIBRARY UPDATE: Updated utilities to version 5.0.14.
+
+---
+
 **Changes in PeptideShaker 2.0.17 (March 30. 2021):**
 
 * FEATURE IMPROVEMENT: Re-added the check for duplicate accession numbers in FASTA files.
