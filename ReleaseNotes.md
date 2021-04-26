@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 2.0.23 (April 26. 2021):**
+
+* BUG FIX: Fixed a backwards compatibility bug for the cms files.
+* LIBRARY UPDATE: Updated utilities to version 5.0.17.
+
+---
+
 **Changes in PeptideShaker 2.0.22 (April 26. 2021):**
 
 * BUG FIX: Fixed a bug that occurred if not using a log folder and not exporting a psdb file.
