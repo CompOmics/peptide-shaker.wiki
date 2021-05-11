@@ -2,24 +2,23 @@
 
 # PeptideShaker Command Line Interface #
 
-The PeptideShaker command line interface can be used to process identification files and output identification results in various formats.
+PeptideShaker provides several command line interfaces that can be used to process MS identification files produced by search and _de novo_ engines and output results in various formats.
 
-There are six main sections to this page:
-
-  * [A) PeptideShakerCLI](#a---peptideshakercli) - data processing
-  * [B) ReportCLI](#b---reportcli) - identification results exports
-  * [C) FollowUpCLI](#c---followupcli) - export for follow up analysis
-  * [D) MzidCLI](#d---mzidcli) - export as mzIdentML
-  * [E) PathSettingsCLI](#e---pathsettingscli) - set the paths to use
-  * [F) General](#f---general) - general command line help
+  * [A) PeptideShakerCLI](#a---peptideshakercli) - creates a PeptideShaker project
+  * [B) ReportCLI](#b---reportcli) - exports identification results from a PeptideShaker project as text file
+  * [C) FollowUpCLI](#c---followupcli) - export files for follow up analysis from a PeptideShaker project
+  * [D) MzidCLI](#d---mzidcli) - export an mzIdentML file from a PeptideShaker project
+  * [E) StirredCLI](#e---stirredcli) - export an mzIdentML file from a set of MS identification files produced by search and _de novo_ engines
+  * [F) PathSettingsCLI](#f---pathsettingscli) - set the paths to use
+  * [G) General](#g---general) - general command line help
 
 Note that ReportCLI, FollowUpCLI, MzidCLI and PathSettingsCLI options can also be appended directly to PeptideShakerCLI command lines.
 
 All command line options have the same overall structure and only differ in the features and parameters available.
 
-Identification parameters for use in PeptideShakerCLI can be provided as a file. Identification parameter files are in the [json](https://en.wikipedia.org/wiki/JSON) format and can be created in the graphical user interface, using the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI), or using third party tools. Alternatively, the parameters can be passed directly to PeptideShakerCLI by using the command line arguments of the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI).
+Identification parameters can be provided as a file. Identification parameter files are in the [json](https://en.wikipedia.org/wiki/JSON) format and can be created in the graphical user interface, using the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI), or using third party tools. Alternatively, the parameters can be passed directly to PeptideShakerCLI by using the command line arguments of the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI).
 
-Temporary folders used in the processing can be set via [PathSettingsCLI](#pathsettingscli). Note that PeptideShaker back-end relies on a database allowing only a single open connection at a time. It is thus important to use a single instance of PeptideShakerCLI at a time. In distributed setups, we recommend keeping a clean copy of PeptideShaker, and distribute it to the different workers prior to execution.
+Temporary folders used in the processing can be set via [PathSettingsCLI](#pathsettingscli). It is recommended to use a single instance of PeptideShakerCLI at a time. In distributed setups, we recommend keeping a clean copy of PeptideShaker, and distribute it to the different nodes prior to execution.
 
 ---
 
@@ -382,29 +381,89 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PathSettingsCLI [para
 
 ---
 
-## F - General ##
+## F - PathSettingsCLI ##
+
+**Standard command line**
+
+```java
+java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PathSettingsCLI [parameters]
+```
+
+**Generic temporary folder**
+
+```
+-temp_folder               A folder for temporary file storage. Use only if 
+                           you encounter problems with the default configuration.
+
+-log                       Folder where the log files are written.
+
+-use_log_folder            Use the log folder. 0: write logs and errors to standard output, 
+                           1: use the log folder. Default: 1.
+```
+
+**Specific path setting**
+
+```
+-peptideshaker_matches_directory    
+                           Folder where identification matches are temporarily 
+                           saved to reduce the memory footprint.
+
+-peptideshaker_user_preferences     
+                           Folder containing the PeptideShaker user preferences file.
+
+-peptideshaker_exports     Folder containing the user custom exports file.
+
+-utilities_user_preferences         
+                           Folder containing the compomics utilities user preferences file.
+
+-ptm_configuration         Folder containing the PTM user preferences file.
+
+-fasta_indexes             Folder containing the indexes of the protein sequences databases.
+
+-gene_mapping              Folder containing the gene mapping files.
+
+-pride_annotation          Folder containing the PRIDE annotation preferences.
+```
+
+[Go to top of page](#peptideshakercli)
+
+---
+
+## G - General ##
 
 **Comma Separated Lists**
 
 When using comma separated lists as input please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
 
 ```java
--spectrum_files "C:\..\file_1.mgf, C:\..\file_2.mgf"
+-spectrum_files "/../file_1.mgf,/../file_2.mgf"
 ```
 
 **Absolute Paths**
 
-In general it is recommended to use absolute paths.
+In general it is recommended to use absolute paths. Its is recommended to avoid spaces and special characters in paths.
 
 **Memory Settings**
 
-Remember that big datasets require more than the default memory provided to the Java virtual machine, so for larger dataset please increase the maximum memory setting. Example, for a maximum of 2GB of memory:
+Remember that big datasets require more than the default memory provided to the Java virtual machine, so for larger dataset please increase the maximum memory setting. Example, for a maximum of 2 GB of memory:
 
 ```java
 java -Xmx2048M -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [parameters]
 ```
 
 See also: [JavaTroubleShooting](https://github.com/compomics/compomics-utilities/wiki/JavaTroubleShooting).
+
+**Threads and I/O**
+
+For most commands, you can set the number of variants to process in parallel using the command line options. Note, however, that if the performance on your setup is limited by the I/O, this will not have much of an effect. If this is the case please make sure that PeptideShaker has direct and rapid access to the files (i.e. not accessing them through a network). IO is dramatically improved using SSD discs.
+
+Some tasks are parallelized at a deeper level using all available resources. You can override the number of threads used by default using the `-Djava.util.concurrent.ForkJoinPool.common.parallelism` argument. 
+
+Example with 32 threads:
+```
+java -Djava.util.concurrent.ForkJoinPool.common.parallelism=32 -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [parameters]
+```
+
 
 **Opening PeptideShaker Projects**
 
@@ -417,7 +476,7 @@ java -jar PeptideShaker-X.Y.Z.jar -cps "C:\my folder\myCpsFile.psdb"
 To open a zipped PeptideShaker project via a URL from the command line (for display in PeptideShaker) use the following command:
 
 ```java
-java -jar PeptideShaker-X.Y.Z.jar -zipUrl "http://my_url/PS.zip" -zipUrlFolder C:\my folder\"
+java -jar PeptideShaker-X.Y.Z.jar -zipUrl "http://my_url/PS.zip" -zipUrlFolder "/my_folder/"
 ```
 
 **Opening a PX Accession for Reshaking**
