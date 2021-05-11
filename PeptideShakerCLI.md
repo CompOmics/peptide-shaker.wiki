@@ -38,14 +38,14 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -fasta_file (*)            The complete path to the FASTA file.
 
 -identification_files      Identification files in a comma separated list, as compressed zip file, 
-                           or an entire folder. Example: "c:\file1.omx, c:\file1.mzid, c:\file1.t.xml".
+                           or an entire folder. Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
 
 -spectrum_files (*)        The spectrum files (mgf or mzML format) in a comma separated list or an 
-                           entire folder. Example: "c:\file1.mgf, c:\file2.mzml".
+                           entire folder. Example: "/myFolder/file1.mzml,/myFolder/file2.mzml".
 
 -id_params (*)             The identification parameters file (.par). 
                            Generated using the GUI or via IdentificationParametersCLI.
-                           Example: "c:\search_parameters.par". 
+                           Example: "/myFolder/search_parameters.par". 
                            Alternatively, IdentificationParametersCLI parameters can be passed directly.
 
 (*) Not mandatory if these files are part of a zip file input with the identification files.
@@ -55,7 +55,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 
 ```
 -out                       PeptideShaker output file (.psdb). If the file already exists 
-                           it will be silently overwritten. Example: "c:\ps_output.psdb".
+                           it will be silently overwritten. Example: "/myFolder/ps_output.psdb".
 
 -zip                       Exports the entire project as a zip file in the file specified.
 
@@ -77,10 +77,10 @@ PeptideShakerCLI example where _X_, _Y_ and _Z_ have to be replaced by the actua
 
 ```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI 
--reference myReference -fasta_file "C:\my folder\my_data.fasta"
--identification_files "C:\my folder" -spectrum_files "C:\my folder" 
--id_params "C:\my folder\my_search_params.par" 
--out "C:\my folder\myCpsFile.psdb"
+-reference myReference -fasta_file "/myFolder/my_data.fasta"
+-identification_files "/myFolder" -spectrum_files "/myFolder" 
+-id_params "/myFolder/my_search_params.par" 
+-out "/myFolder/myCpsFile.psdb"
 ```
 
 _Note that for readability the command is here split over multiple lines. When used the command should of course be a single line._
@@ -152,7 +152,7 @@ ReportCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual versi
 
 ```java
 java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.ReportCLI 
--in "C:\my folder\myCpsFile.psdb" -out_reports "C:\my folder" -reports "0, 3" -report_prefix "my_" -gzip 0
+-in "/myFolder/myCpsFile.psdb" -out_reports "/myFolder" -reports "0, 3" -report_prefix "my_" -gzip 0
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -275,7 +275,7 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 FollowUpCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
 
 ```java
-java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "C:\my folder\myCpsFile.psdb" -spectrum_folder "C:\my folder" -psm_type 0
+java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI -in "/myFolder/myCpsFile.psdb" -spectrum_folder "/myFolder" -psm_type 0
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -335,7 +335,57 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 
 ## E - StirredCLI ##
 
-**Work in Progress**
+**Standard command line**
+
+```java
+java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.StirredCLI [parameters]
+```
+
+**Mandatory parameters**
+
+```
+
+-i/--input                 Identification files in a comma separated list, as compressed zip file, 
+                           or an entire folder. Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
+
+-o/--output                The folder where to write the results..
+
+-f/--fasta (*)             The complete path to the FASTA file.
+
+-s/--spectrum (*)          The spectrum files (mgf or mzML format) in a comma separated list or an 
+                           entire folder. Example: "/myFolder/file1.mzml,/myFolder/file2.mzml".
+
+-p/--id_params (*)         The identification parameters file (.par). 
+                           Generated using the GUI or via IdentificationParametersCLI.
+                           Example: "/myFolder/search_parameters.par". 
+                           Alternatively, IdentificationParametersCLI parameters can be passed directly.
+
+(*) Not mandatory if these files are part of a zip file input with the identification files.
+```
+
+**Optional parameters:**
+
+```
+-cfn/--contactFirstName    The first name of the contact to annotate in the mzIdentML file. 
+                           Default: 'Unknown'.
+
+-cln/--contactLastName     The last name of the contact to annotate in the mzIdentML file. 
+                           Default: 'Unknown'.
+
+-ca/--contactAddress       The address of the contact to annotate in the mzIdentML file.
+                           Default: 'Unknown'.
+
+-ce/--contactEmail         The email of the contact to annotate in the mzIdentML file.
+                           Default: 'Unknown'.
+
+-con/--contactOrgName      The name of the organization of the contact to annotate in the mzIdentML file.
+                           Default: 'Unknown'.
+
+-coa/--contactOrgAddress   The address of the organization of the contact to annotate in the mzIdentML file.
+                           Default: 'Unknown'.
+
+-coe/--contactOrgEmail     The email of the organization of the contact to annotate in the mzIdentML file.
+                           Default: 'Unknown'.
 ```
 
 [Go to top of page](#peptideshakercli)
@@ -431,7 +481,7 @@ java -Djava.util.concurrent.ForkJoinPool.common.parallelism=32 -cp PeptideShaker
 To open a PeptideShaker project (cps file or zipped cps file) from the command line (for display in PeptideShaker) use the following command:
 
 ```java
-java -jar PeptideShaker-X.Y.Z.jar -cps "C:\my folder\myCpsFile.psdb"
+java -jar PeptideShaker-X.Y.Z.jar -cps "/myFolder/myCpsFile.psdb"
 ```
 
 To open a zipped PeptideShaker project via a URL from the command line (for display in PeptideShaker) use the following command:
