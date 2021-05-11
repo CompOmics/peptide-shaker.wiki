@@ -333,48 +333,9 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.MzidCLI [parameters]
 
 ---
 
-## E - PathSettingsCLI ##
+## E - StirredCLI ##
 
-**Standard command line**
-
-```java
-java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PathSettingsCLI [parameters]
-```
-
-**Generic temporary folder**
-
-```
--temp_folder               A folder for temporary file storage. Use only if 
-                           you encounter problems with the default configuration.
-
--log                       Folder where the log files are written.
-
--use_log_folder            Use the log folder. 0: write logs and errors to standard output, 
-                           1: use the log folder. Default: 1.
-```
-
-**Specific path setting**
-
-```
--peptideshaker_matches_directory    
-                           Folder where identification matches are temporarily 
-                           saved to reduce the memory footprint.
-
--peptideshaker_user_preferences     
-                           Folder containing the PeptideShaker user preferences file.
-
--peptideshaker_exports     Folder containing the user custom exports file.
-
--utilities_user_preferences         
-                           Folder containing the compomics utilities user preferences file.
-
--ptm_configuration         Folder containing the PTM user preferences file.
-
--fasta_indexes             Folder containing the indexes of the protein sequences databases.
-
--gene_mapping              Folder containing the gene mapping files.
-
--pride_annotation          Folder containing the PRIDE annotation preferences.
+**Work in Progress**
 ```
 
 [Go to top of page](#peptideshakercli)
