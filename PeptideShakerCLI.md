@@ -252,13 +252,13 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
                            3: MassLynx.
 
 -inclusion_list_peptide_filters     
-                           Peptide filters to be used for the inclusion list export (comma separated). 
+                           Peptide filters for the inclusion list export (comma separated). 
                            0: Miscleaved Peptides, 
                            1: Reactive Peptides, 
                            2: Degenerated Peptides.
 
 -inclusion_list_protein_filters     
-                           Protein inference filters to be used for the inclusion list export (comma separated). 
+                           Protein inference filters for the inclusion list export (comma separated). 
                            1: Related Proteins, 
                            2: Related and Unrelated Proteins, 
                            3: Unrelated Proteins.
