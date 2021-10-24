@@ -38,7 +38,8 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.PeptideShakerCLI [par
 -fasta_file (*)            The complete path to the FASTA file.
 
 -identification_files      Identification files in a comma separated list, as compressed zip file, 
-                           or an entire folder. Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
+                           or an entire folder. 
+                           Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
 
 -spectrum_files (*)        The spectrum files (mgf or mzML format) in a comma separated list or an 
                            entire folder. Example: "/myFolder/file1.mzml,/myFolder/file2.mzml".
@@ -381,7 +382,8 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.StirredCLI [parameter
 ```
 
 -i/--input                 Identification files in a comma separated list, as compressed zip file, 
-                           or an entire folder. Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
+                           or an entire folder. 
+                           Example: "/myFolder/file1.omx,/myFolder/file1.mzid,/myFolder/file1.t.xml".
 
 -o/--output                The folder where to write the results..
 
