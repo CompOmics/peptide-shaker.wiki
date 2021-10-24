@@ -272,6 +272,39 @@ java -cp PeptideShaker-X.Y.Z.jar eu.isas.peptideshaker.cmd.FollowUpCLI [paramete
 -proteoforms_file      Output file for the proteoforms. (Existing file will be overwritten.)
 ```
 
+**Optional DeeplLC parameters**
+
+```
+-deeplc_file           Path to the file where to write DeepLC peptide files. If the PeptideShaker project 
+                       was built using multiple MS files, one file per MS file will be exported. 
+                       (Should end with .gz. Existing file will be overwritten.)
+```
+
+**Optional MS2PIP parameters**
+
+```
+-ms2pip_file           Path to the file where to write ms2pip peptide files. If the PeptideShaker project 
+                       was built using multiple MS files, one file will be exported for all. 
+                       (Should end with .gz. Existing file will be overwritten.)
+
+-ms2pip_models         Comma separated list of models to write a config file for. Default: CID,HCD.
+```
+
+**Optional Percolator parameters**
+
+```
+-precolator_rt_file    Path to the file containing the RT predictions to include in the percolator 
+                       training file.
+
+-precolator_fragmentation_file         
+                       Path to the file containing the fragmentation predictions to include in the 
+                       percolator training file.
+
+-precolator_file       Path to the file where to write the percolator training file. DeepLC and ms2pip 
+                       files can be provided using the respective options. 
+                       (Should end with .gz. Existing file will be overwritten.)
+```
+
 **FollowUpCLI Example**
 
 FollowUpCLI example where _X_, _Y_ and _Z_ have to be replaced by the actual version of PeptideShaker and _my folder_ by the folder containing the desired files:
