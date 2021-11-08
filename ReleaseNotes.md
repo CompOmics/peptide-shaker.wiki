@@ -4,7 +4,7 @@
 
 **Changes in PeptideShaker 2.2.1 (November 8. 2021):**
 
-* FEATURE IMPROVEMENT: Added support for TMTpro 168-plex.
+* FEATURE IMPROVEMENT: Added support for TMTpro 18-plex.
 * FEATURE IMPROVEMENT: Added a command line option for setting the project type: project_type. 
 * LIBRARY UPDATE: Updated utilities to version 5.0.33.
 
