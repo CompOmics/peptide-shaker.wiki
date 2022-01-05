@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 2.2.3 (January 5. 2022):**
+
+* LIBRARY UPDATE: Updated omssa-parser to version 2.0.4.
+* LIBRARY UPDATE: Updated utilities to version 5.0.35.
+
+---
+
 **Changes in PeptideShaker 2.2.2 (November 15. 2021):**
 
 * LIBRARY UPDATE: Updated omssa-parser to version 2.0.3.
