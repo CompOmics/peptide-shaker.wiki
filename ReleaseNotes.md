@@ -4,7 +4,7 @@
 
 **Changes in PeptideShaker 2.2.10 (September 20. 2022):**
 
-FEATURE IMPROVEMENT: Updated Ensembl to version 104 and Ensembl Genomes to version 51.
+* FEATURE IMPROVEMENT: Updated Ensembl to version 104 and Ensembl Genomes to version 51.
 
 ---
 
