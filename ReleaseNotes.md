@@ -4,7 +4,7 @@
 
 **Changes in PeptideShaker 2.2.12 (September 27. 2022):**
 
-* LIBRARY UPDATE: Updated utilities to version 5.0.46, updating from http to https in the software setup dialogs.
+* LIBRARY UPDATE: Updated utilities to version 5.0.47, updating from http to https in the software setup dialogs.
 
 ---
 
