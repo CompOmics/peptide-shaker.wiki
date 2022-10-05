@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 2.2.15 (October 5. 2022):**
+
+* FEATURE IMPROVEMENT: Minor improvement to the scaling for mirrored spectra.
+* LIBRARY UPDATE: Updated utilities to version 5.0.49.
+
+---
+
 **Changes in PeptideShaker 2.2.14 (October 5. 2022):**
 
 * BUG FIX: Fixed a bug in the Modifications tab where the mirrored spectrum was not always updated correctly.
