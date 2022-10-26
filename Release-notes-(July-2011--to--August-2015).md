@@ -1,4 +1,4 @@
-# ReleaseNotes (July 2011 - August 2015)
+# ReleaseNotes (July 2011 to August 2015)
 
 ----
 
