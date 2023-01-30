@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 2.2.18 (January 30. 2022):**
+**Changes in PeptideShaker 2.2.18 (January 30. 2023):**
 
 * NEW FEATURE: Added support for parsing Sage output.
 * FEATURE IMPROVEMENT: Added high resolution versions of the charts.
