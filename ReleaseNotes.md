@@ -6,7 +6,6 @@
 
 * NEW FEATURE: Added support for extracting all spectra (and not just MS2) when parsing mzML files (beta).
 * BUG FIX: Sage results can now be opened from the command line (and from SearchGUI).
-
 * LIBRARY UPDATE: Updated utilities to version 5.0.65.
 
 ---
