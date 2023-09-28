@@ -2,6 +2,17 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.0 (September 28. 2023):**
+
+* NEW FEATURE: Added export of [SDRF](https://psidev.info/srdf) next to the mzIdentML exports.
+* FEATURE IMPROVEMENT: Improved the PTM mapping.
+* FEATURE IMPROVEMENT: Backend improvements to (hopefully) improve stability.
+* LIBRARY UPDATE: Updated utilities to version 5.1.3.
+
+_Note: Due to the backend changes older PeptideShaker projects can not be opened in this new version. Please use version 2.2.5 to open older projects._ 
+
+---
+
 **Changes in PeptideShaker 2.2.5 (May 9. 2023):**
 
 * LIBRARY UPDATE: Updated utilities to version 5.0.70.
