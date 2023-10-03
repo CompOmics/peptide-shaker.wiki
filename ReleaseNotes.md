@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.1 (October 3. 2023):**
+
+* FEATURE IMPROVEMENT: Updated the example dataset.
+
+---
+
 **Changes in PeptideShaker 3.0.0 (September 28. 2023):**
 
 * NEW FEATURE: Added export of [SDRF](https://psidev.info/srdf) next to the mzIdentML exports.
