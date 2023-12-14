@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.4 (December 14. 2023):**
+
+* FEATURE IMPROVEMENT: Updated the Example dataset.
+* LIBRARY UPDATE: Updated utilities to version 5.1.6.
+
+---
+
 **Changes in PeptideShaker 3.0.3 (November 29. 2023):**
 
 * BUG FIX: Fixed a bug in parsing organism names with trailing parenthesis information.
