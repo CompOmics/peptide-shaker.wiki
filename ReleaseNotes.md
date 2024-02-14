@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in PeptideShaker 3.0.6 (February 14. 2023):**
+**Changes in PeptideShaker 3.0.6 (February 14. 2024):**
 
 * LIBRARY UPDATE: Updated utilities to version 5.1.8.
 
