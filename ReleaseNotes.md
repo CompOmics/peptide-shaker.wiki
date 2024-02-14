@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.6 (February 14. 2023):**
+
+* LIBRARY UPDATE: Updated utilities to version 5.1.8.
+
+---
+
 **Changes in PeptideShaker 3.0.5 (December 20. 2023):**
 
 * BUG FIX: Bug fixes related to the filtering of proteins, peptides and PSMs.
