@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.8 (April 15. 2024):**
+
+* LIBRARY UPDATE: Updated utilities to version 5.1.11.
+
+---
+
 **Changes in PeptideShaker 3.0.7 (April 12. 2024):**
 
 * FEATURE IMPROVEMENT: Added support for larger spectrum files.
