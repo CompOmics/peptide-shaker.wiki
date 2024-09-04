@@ -2,6 +2,18 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.9 (September 4. 2024):**
+
+* LIBRARY UPDATE: Updated jackson-annotations to version 2.17.0.
+* LIBRARY UPDATE: Updated jackson-databind to version 2.17.0.
+* LIBRARY UPDATE: Updated httpclient to version 4.5.14.
+* LIBRARY UPDATE: Updated spring-webmvc to version 6.1.5.
+* LIBRARY UPDATE: Updated commons-text to version 1.11.0.
+* LIBRARY UPDATE: Updated poi to version 5.2.5.
+* LIBRARY UPDATE: Updated utilities to version 5.1.14.
+
+---
+
 **Changes in PeptideShaker 3.0.8 (April 15. 2024):**
 
 * LIBRARY UPDATE: Updated utilities to version 5.1.11.
