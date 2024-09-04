@@ -4,6 +4,7 @@
 
 **Changes in PeptideShaker 3.0.9 (September 4. 2024):**
 
+* FEATURE IMPROVEMENT: Doubled the chunk size for the FMIndex as a quick fix to support larger databases.
 * LIBRARY UPDATE: Updated jackson-annotations to version 2.17.0.
 * LIBRARY UPDATE: Updated jackson-databind to version 2.17.0.
 * LIBRARY UPDATE: Updated httpclient to version 4.5.14.
