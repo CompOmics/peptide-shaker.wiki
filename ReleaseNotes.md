@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.10 (September 10. 2024):**
+
+* BUG FIX: Fixed bugs in the gzip option for ReportCLI.
+* LIBRARY UPDATE: Updated utilities to version 5.1.15.
+
+---
+
 **Changes in PeptideShaker 3.0.9 (September 4. 2024):**
 
 * FEATURE IMPROVEMENT: Doubled the chunk size for the FMIndex as a quick fix to support larger databases.
