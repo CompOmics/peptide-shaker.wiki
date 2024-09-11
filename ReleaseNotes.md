@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.11 (September 12. 2024):**
+
+* BUG FIX: Fixed an indexing bug in the PTM coverage plot.
+* BUG FIX: Fixed a bug in the PTM indexing in the protein reports.
+
+---
+
 **Changes in PeptideShaker 3.0.10 (September 10. 2024):**
 
 * BUG FIX: Fixed bugs in the gzip option for ReportCLI.
