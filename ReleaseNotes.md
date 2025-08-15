@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.12 (August 15. 2025):**
+
+* LIBRARY UPDATE: Updated utilities to version 5.1.17.
+
+---
+
 **Changes in PeptideShaker 3.0.11 (September 12. 2024):**
 
 * BUG FIX: Fixed an indexing bug in the PTM coverage plot.
