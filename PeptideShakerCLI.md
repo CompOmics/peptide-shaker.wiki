@@ -547,7 +547,7 @@ To open a zipped PeptideShaker project via a URL from the command line (for disp
 java -jar PeptideShaker-X.Y.Z.jar -zipUrl "http://my_url/PS.zip" -zipUrlFolder "/my_folder/"
 ```
 
-**Opening a PX Accession for Reshaking**
+**Opening a PX Accession for Reshaking** - no longer supported
 
 To open a PX accession directly in the Reshake mode use:
 
