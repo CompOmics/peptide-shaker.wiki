@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in PeptideShaker 3.0.13 (November 26. 2025):**
+
+* FEATURE IMPROVEMENT: Disabled the broken PRIDE Reshake feature.
+* LIBRARY UPDATE: Updated spring-webmvc to version 6.2.11.
+
+---
+
 **Changes in PeptideShaker 3.0.12 (August 15. 2025):**
 
 * LIBRARY UPDATE: Updated utilities to version 5.1.17.
